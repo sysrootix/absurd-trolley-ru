@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Вагонетка по-русски",
+  "version": "1.0.0",
+  "description": "Русский перевод всех 28 задач Absurd Trolley Problems на Neal.fun для Opera GX.",
+  "content_scripts": [{
+    "matches": ["https://neal.fun/absurd-trolley-problems", "https://neal.fun/absurd-trolley-problems/*", "https://neal.fun/absurd-trolley-problems?*"],
+    "js": ["levels.js", "translate.js"],
+    "css": ["style.css"],
+    "run_at": "document_idle"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["fonts/*.woff2"],
+    "matches": ["https://neal.fun/*"]
+  }]
+}
